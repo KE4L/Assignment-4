@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>West Rouge Tennis Club - Online Membership Registration</title>
+    <link rel="stylesheet" href="membership.css">
+</head>
+
+<body>
+
+<header class="banner">
+    <a href="https://www.westrougetennisclub.com">
+        <img src="WRTC-banner.png" alt="WRTC-banner">
+    </a>
+    <h1>West Rouge Tennis Club<br>2024 Membership Registration</h1>
+     <p class="club-address">
+        West Rouge Tennis Club<br>
+        c/o 1449 Rosebank Rd<br>
+        Pickering, ON, L1V 1P3
+     </p>
+</header>
+
+<main>
+<form class="form-container">
+
+    <fieldset>
+        <legend>Member Information</legend>
+
+        <div class="grid">
+            <label>Family Name:
+                <input type="text" required>
+            </label>
+
+            <label>Given Name:
+                <input type="text" required>
+            </label>
+
+            <label>Age:
+                <input type="number" required>
+            </label>
+
+            <label>Email Address:
+                <input type="email" required>
+            </label>
+
+            <label>Telephone:
+                <input type="tel" required>
+            </label>
+
+            <label>Address:
+                <input type="text" required>
+            </label>
+
+            <label>Postal Code:
+                <input type="text" required>
+            </label>
+        </div>
+    </fieldset>
+
+    <fieldset>
+        <legend>Membership Types</legend>
+
+        <table class="prices">
+            <tr>
+                <th>Type</th>
+                <th>Cost</th>
+                <th>Select</th>
+            </tr>
+
+            <tr>
+                <td>
+                    <strong>Adult</strong><br>
+                    Anyone between 18–64 years of age.
+                </td>
+                <td>$80</td>
+                <td><input type="radio" name="membership" value="adult" required></td>
+            </tr>
+
+            <tr>
+                <td>
+                    <strong>Family</strong><br>
+                    Two adults plus up to three juniors at the same address.
+                </td>
+                <td>$180</td>
+                <td><input type="radio" name="membership" value="family"></td>
+            </tr>
+
+            <tr>
+                <td>
+                    <strong>Junior</strong><br>
+                    Under 18 years of age as of January 1.
+                </td>
+                <td>$50</td>
+                <td><input type="radio" name="membership" value="junior"></td>
+            </tr>
+
+            <tr>
+                <td>
+                    <strong>Senior</strong><br>
+                    65+ years of age as of January 1.
+                </td>
+                <td>$60</td>
+                <td><input type="radio" name="membership" value="senior"></td>
+            </tr>
+        </table>
+    </fieldset>
+
+    <fieldset>
+        <legend>House Leagues (Doubles Only)</legend>
+
+        <table class="prices">
+            <tr>
+                <th>League</th>
+                <th>Cost</th>
+                <th>Select</th>
+            </tr>
+
+            <tr>
+                <td>Men's League (Spring Monday Night)</td>
+                <td>$20</td>
+                <td><input type="radio" name="mens"></td>
+            </tr>
+
+            <tr>
+                <td>Ladies League (Spring Monday Night)</td>
+                <td>$20</td>
+                <td><input type="radio" name="ladies"></td>
+            </tr>
+
+            <tr>
+                <td>Mixed League (Summer Wednesday Night)</td>
+                <td>$20</td>
+                <td><input type="radio" name="mixed"></td>
+            </tr>
+        </table>
+    </fieldset>
+
+    <fieldset>
+        <legend>Payment Options</legend>
+        <p>Please choose how you would like to pay through our secure online system:</p>
+
+        <label class="pay-option">
+            <input type="radio" name="payment" value="credit" required>
+            Credit Card (Visa / Mastercard)
+        </label>
+
+        <div class="credit-details">
+            <label>Card Number:
+                <input type="text" maxlength="16" placeholder="1234 5678 9012 3456">
+            </label>
+
+            <label>Expiry Date:
+                <input type="month">
+            </label>
+
+            <label>CVV:
+                <input type="text" maxlength="4" placeholder="123">
+            </label>
+        </div>
+
+        <label class="pay-option">
+            <input type="radio" name="payment" value="paypal">
+            PayPal (You will be redirected after submission)
+        </label>
+    </fieldset>
+
+    <div class="buttons">
+        <button type="submit">Register Now</button>
+        <button type="reset">Clear Form</button>
+    </div>
+
+</form>
+</main>
+
+</body>
+</html>
